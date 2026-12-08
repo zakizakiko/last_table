@@ -1,0 +1,1 @@
+Netlifyの環境変数 LAST_BORDS_ADMIN_PASSWORD に20文字以上のランダムな専用パスワードを設定し、Functionsを含めて再デプロイします。公開サイトのURLに /.netlify/functions/admin を付けて開き、ユーザー名 admin と設定したパスワードでログインします。
